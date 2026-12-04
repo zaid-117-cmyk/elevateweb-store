@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { useLenis } from './hooks/useLenis';
 import { SelfTrustLandingPage } from './pages/SelfTrustLandingPage';
+import { WorkRecoveryOSPage } from './pages/WorkRecoveryOSPage';
 import { UserDashboardPage } from './pages/UserDashboardPage';
 import { PartnerDashboardPage } from './pages/PartnerDashboardPage';
 
@@ -18,6 +19,11 @@ const AppContent: React.FC = () => {
           <Route path="/self-trust" element={<SelfTrustLandingPage />} />
           <Route path="/the-self-trust-protocol" element={<SelfTrustLandingPage />} />
           <Route path="/self-trust-protocol" element={<SelfTrustLandingPage />} />
+
+          {/* Work Recovery OS™ (v2.1) — Connected to Whop */}
+          <Route path="/work-recovery-os" element={<WorkRecoveryOSPage />} />
+          <Route path="/work-recovery" element={<WorkRecoveryOSPage />} />
+          <Route path="/recovery" element={<WorkRecoveryOSPage />} />
           
           {/* User Streak & Execution Dashboard */}
           <Route path="/dashboard" element={<UserDashboardPage />} />

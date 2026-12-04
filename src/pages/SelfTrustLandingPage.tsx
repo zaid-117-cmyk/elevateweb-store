@@ -450,6 +450,8 @@ export const SelfTrustLandingPage: React.FC = () => {
       {/* FOOTER */}
       <footer className="max-w-6xl mx-auto px-6 pt-12 border-t border-slate-800/80 text-center text-xs text-slate-500 space-y-4">
         <div className="flex flex-wrap items-center justify-center gap-6 text-slate-400 font-mono">
+          <a href="/work-recovery-os" className="hover:text-white">Work Recovery OS</a>
+          <span>•</span>
           <a href="/dashboard" className="hover:text-white">User Dashboard</a>
           <span>•</span>
           <a href="/partner-dashboard" className="hover:text-white">Partner Portal</a>

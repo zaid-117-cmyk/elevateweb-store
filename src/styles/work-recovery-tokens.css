@@ -1,0 +1,73 @@
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 */
+/* Hallmark · genre: editorial · macrostructure: Split Studio · theme: Studio · enrichment: none (real product assets) · nav: N9 · footer: Ft1 */
+
+:root {
+  /* Paper & ink layers — mineral stone paper + deep slate-forest ink (no pure #000/#fff) */
+  --wro-color-paper:      oklch(97% 0.008 98);
+  --wro-color-paper-2:    oklch(94% 0.010 98);
+  --wro-color-paper-3:    oklch(90.5% 0.012 98);
+  --wro-color-rule:       oklch(83% 0.012 110);
+  --wro-color-rule-2:     oklch(70% 0.014 130);
+  --wro-color-muted:      oklch(43% 0.015 150);
+  --wro-color-ink-2:      oklch(31% 0.016 155);
+  --wro-color-ink:        oklch(20% 0.016 160);
+
+  /* Single botanical sage accent + guaranteed high-contrast ink */
+  --wro-color-accent:     oklch(38% 0.095 162);
+  --wro-color-accent-hi:  oklch(33% 0.100 162);
+  --wro-color-accent-lo:  oklch(92% 0.025 162);
+  --wro-color-accent-ink: oklch(98% 0.005 98);
+  --wro-color-focus:      oklch(34% 0.120 162);
+
+  /* Semantic state tokens (paired with icons/text, never color alone) */
+  --wro-color-ok:         oklch(40% 0.110 155);
+  --wro-color-warn:       oklch(52% 0.130 75);
+  --wro-color-err:        oklch(48% 0.170 25);
+
+  /* 2+1 typography ceiling */
+  --wro-font-display:     "Fraunces", ui-serif, Georgia, serif;
+  --wro-font-body:        "Plus Jakarta Sans", ui-sans-serif, sans-serif;
+  --wro-font-outlier:     "JetBrains Mono", ui-monospace, monospace;
+
+  /* 1.25 Major Third type scale (minimum 16px body, roman headings capped <= 5.25rem) */
+  --wro-text-xs:          0.75rem;
+  --wro-text-sm:          0.875rem;
+  --wro-text-base:        1rem;
+  --wro-text-md:          1.25rem;
+  --wro-text-lg:          1.5625rem;
+  --wro-text-xl:          1.9531rem;
+  --wro-text-2xl:         2.4414rem;
+  --wro-text-display:     clamp(2.15rem, 3.6vw + 0.85rem, 3.65rem);
+
+  /* 4-pt spacing scale */
+  --wro-space-3xs:        0.125rem;
+  --wro-space-2xs:        0.25rem;
+  --wro-space-xs:         0.5rem;
+  --wro-space-sm:         0.75rem;
+  --wro-space-md:         1rem;
+  --wro-space-lg:         1.5rem;
+  --wro-space-xl:         2.5rem;
+  --wro-space-2xl:        4rem;
+  --wro-space-3xl:        5.5rem;
+  --wro-page-gutter:      clamp(1rem, 4vw, 3rem);
+  --wro-max-width:        72rem;
+
+  /* Geometry, borders & elevation */
+  --wro-rule-hair:        1px;
+  --wro-radius-sm:        4px;
+  --wro-radius-md:        8px;
+  --wro-shadow-whisper:   0 1px 2px oklch(20% 0.015 160 / 0.06);
+
+  /* Motion canon (editorial restraint) */
+  --wro-ease-out:         cubic-bezier(0.16, 1, 0.3, 1);
+  --wro-ease-in:          cubic-bezier(0.7, 0, 0.84, 0);
+  --wro-ease-in-out:      cubic-bezier(0.65, 0, 0.35, 1);
+  --wro-dur-micro:        120ms;
+  --wro-dur-short:        200ms;
+  --wro-dur-long:         360ms;
+
+  /* Named z-index scale */
+  --wro-z-base:           1;
+  --wro-z-raised:         10;
+  --wro-z-sticky:         200;
+}

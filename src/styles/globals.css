@@ -17,12 +17,13 @@ html {
   font-family: var(--font-body);
   background-color: #ffffff;
   color: #000000;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  overflow-x: hidden;
+  overflow-x: clip;
   margin: 0;
   padding: 0;
 }
