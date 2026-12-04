@@ -227,6 +227,11 @@ const FAQS: FaqItem[] = [
       'No. Every tier is a one-time download hosted through Whop (`Free` at $0, `Core` at $29, `Complete` at $49, and `Team / EAP` at $199 for up to 15 seats). There are no recurring charges.'
   },
   {
+    question: 'What is your refund policy? Are refunds available?',
+    answer:
+      'No refunds are available—all purchases are final. Because every paid edition delivers immediate, permanent access to downloadable PDFs, MP3 audio tracks, and ZIP bundles, we cannot accept returns or process refunds once purchased. Try the Free 90-Second Stealth Reset ($0) first if you want to preview the format before buying.'
+  },
+  {
     question: 'Why are both Color and B&W Ink-Saver PDFs included?',
     answer:
       'Many people print the 3-task cap sheets and bedside night-worry strips on an office black-and-white printer. The B&W files remove heavy background fills so cards stay crisp without wasting toner.'
